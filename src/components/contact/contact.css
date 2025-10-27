@@ -1,0 +1,36 @@
+.contact-container{
+    margin-block: 2rem;
+}
+.contact-divider{
+    
+}
+.contact-header{
+    text-align: center;
+    font-family: 'Mukta', sans-serif;
+    font-size: 1.5rem;
+}
+.contact-list{
+    margin: auto;
+    display: flex;
+    flex-direction: row;
+    align-items: baseline;
+    width: fit-content;
+    gap: 0.5rem;
+
+}
+.contact-item{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin-block: 0.25rem;
+}
+.contact-item-tag{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: 'Mukta', sans-serif;
+    color: black;
+}
+.contact-item-icon{
+    height: 2rem;
+}

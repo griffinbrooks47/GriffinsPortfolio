@@ -1,0 +1,174 @@
+/* === Base Styles === */
+div {
+  font-family: 'Mukta', sans-serif;
+  color: #222;
+}
+
+/* === Layout Containers === */
+.projects-container {
+  margin-top: 7rem;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.projects-header {
+  font-size: 1.75rem;
+  margin-bottom: 2rem;
+  font-weight: 600;
+  text-align: center;
+  color: #111;
+}
+
+/* === Project Card === */
+.project-card {
+  background-color: #fff;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  margin-bottom: 4rem;
+  border-radius: 0.8rem;
+  box-shadow: rgba(0, 0, 0, 0.12) 0px 4px 12px;
+  padding: 1rem 3rem 2.5rem;
+  transition: box-shadow 0.2s ease, transform 0.15s ease;
+  max-width: 55rem;
+}
+
+.project-card:hover {
+  box-shadow: rgba(0, 0, 0, 0.18) 0px 6px 20px;
+  transform: translateY(-2px);
+}
+
+/* === Project Title === */
+.project-title {
+  font-size: 1.65rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+  text-align: center;
+}
+
+/* === Project Buttons === */
+.project-buttons {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 0.65rem;
+  margin: 0.75rem 0 1rem;
+}
+
+.project-button {
+  list-style: none;
+}
+
+.project-button-tag {
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 0.4rem;
+  padding: 0.45rem 1rem;
+  border-radius: 0.4rem;
+  background-color: #fdfdfd;
+  border: 1px solid rgba(0, 0, 0, 0.1);
+  box-shadow: rgba(0, 0, 0, 0.04) 0px 1px 2px 0px,
+    rgba(27, 31, 35, 0.15) 0px 0px 0px 1px;
+  text-decoration: none;
+  color: #111;
+  font-weight: 500;
+  transition: all 0.15s ease;
+}
+
+.project-button-tag:hover {
+  background-color: #f4f4f4;
+  border-color: rgba(0, 0, 0, 0.15);
+  box-shadow: rgba(0, 0, 0, 0.16) 0px 3px 6px,
+    rgba(0, 0, 0, 0.23) 0px 3px 6px;
+  transform: translateY(-1px);
+}
+
+.project-button-icon {
+  height: 1.4rem;
+}
+
+/* === Project Description === */
+.project-desc {
+  font-size: 1.05rem;
+  line-height: 1.7;
+  text-align: justify;
+  max-width: 45rem;
+  margin-top: 1.25rem;
+  margin-bottom: 2rem;
+  color: #333;
+}
+
+.project-desc hr {
+  border: 0;
+  height: 1px;
+  background: linear-gradient(
+    to right,
+    transparent,
+    rgba(0, 0, 0, 0.15),
+    transparent
+  );
+  width: 100%;
+  margin: 1.5rem 0;
+}
+
+/* === Project Skills === */
+.project-skills {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 0.7rem;
+  margin-top: 0.25rem;
+  margin-bottom: 1rem;
+}
+
+.project-skill {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0.45rem 1.1rem;
+  border-radius: 0.2rem;
+  background: #fafafa;
+  box-shadow: rgba(0, 0, 0, 0.08) 0px 1px 3px 0px;
+  font-size: 0.95rem;
+  font-weight: 500;
+  transition: all 0.15s ease-in-out;
+}
+
+.project-skill:hover {
+  background-color: #f0f0f0;
+  transform: translateY(-2px);
+}
+
+/* === Responsive Adjustments === */
+@media only screen and (max-width: 768px) {
+  .projects-container {
+    margin-top: 5rem;
+  }
+
+  .projects-header {
+    font-size: 1.4rem;
+    margin-bottom: 1rem;
+  }
+
+  .project-card {
+    width: 92%;
+    padding: 2rem 1rem;
+  }
+
+  .project-desc {
+    font-size: 0.95rem;
+    padding-inline: 0.5rem;
+    text-align: left;
+    line-height: 1.55;
+  }
+
+  .project-skills {
+    gap: 0.5rem;
+  }
+
+  .project-skill {
+    padding: 0.35rem 0.8rem;
+  }
+}
